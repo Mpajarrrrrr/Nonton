@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simaksi Nonton 3726 MDPL</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#eef0fa; --card:#ffffff; --ink:#151b3d; --muted:#5a6286; --line:#d5d9ee;
+  --accent:#e4572e; --accent-ink:#ffffff; --sun:#f2a516; --ok:#1f7a5a;
+  --sky1:#dfe5ff; --sky2:#ffe3c9; --ridge:#27306b;
+  --head:'Bricolage Grotesque','Trebuchet MS',system-ui,sans-serif; --body:'Figtree',system-ui,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0c1230; --card:#161e4a; --ink:#f3f5ff; --muted:#a3acd6; --line:#2c366e;
+  --accent:#ff7a59; --accent-ink:#1c0a04; --sun:#ffc54a; --ok:#6fe0b4;
+  --sky1:#141c4d; --sky2:#4a2a4f; --ridge:#080c24; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1230; --card:#161e4a; --ink:#f3f5ff; --muted:#a3acd6; --line:#2c366e;
+  --accent:#ff7a59; --accent-ink:#1c0a04; --sun:#ffc54a; --ok:#6fe0b4;
+  --sky1:#141c4d; --sky2:#4a2a4f; --ridge:#080c24; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--body);min-height:100vh}
+.wrap{max-width:540px;margin:0 auto;padding:0 0 48px}
+.hero{background:linear-gradient(180deg,var(--sky1),var(--sky2));padding:28px 22px 0;position:relative;overflow:hidden}
+.stamp{font-size:.8rem;font-weight:600;color:var(--muted);letter-spacing:.04em;margin:0}
+h1{font:800 clamp(2.1rem,10vw,3rem)/1.02 var(--head);margin:.3em 0 .25em;text-wrap:balance}
+.lead{margin:0 0 14px;color:var(--muted);max-width:42ch}
+.facts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 6px}
+.facts div{background:var(--card);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.9rem;display:flex;gap:6px}
+.facts dt{color:var(--muted);font-weight:500}.facts dd{margin:0}
+.alt{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:14px;position:relative;z-index:1}
+.alt-n{font:800 clamp(3rem,16vw,4.6rem)/.9 var(--head);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.alt-n small{font-size:.32em;font-weight:700;margin-left:6px;color:var(--muted);letter-spacing:0}
+.alt-p{font-weight:600;color:var(--muted);font-size:.85rem;text-align:right;padding-bottom:6px}
+.ridge{display:block;width:100%;height:96px;margin-top:-30px;color:var(--ridge)}
+#flag{transition:transform .6s cubic-bezier(.3,.8,.3,1)}
+.card{background:var(--card);margin:-6px 16px 0;border-radius:18px;padding:22px 20px 20px;border:1px solid var(--line);position:relative}
+.q{font:700 clamp(1.4rem,6vw,1.75rem)/1.15 var(--head);margin:0 0 4px;text-wrap:balance}
+.sub{margin:0 0 16px;color:var(--muted);font-size:.95rem}
+.opts{display:grid;gap:9px;border:0;padding:0;margin:0;min-width:0}
+.opt{display:flex;gap:11px;align-items:flex-start;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer}
+.opt:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.opt input{margin-top:.3em;accent-color:var(--accent);width:18px;height:18px;flex:none}
+.opt b{font-weight:600}.opt small{display:block;color:var(--muted);font-size:.86rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips .opt{padding:9px 14px;border-radius:999px;align-items:center}.chips .opt input{margin:0}
+input[type=text],textarea{width:100%;font:inherit;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px}
+textarea{min-height:100px;resize:vertical}
+input[type=range]{width:100%;accent-color:var(--accent);height:32px}
+.meter{font:700 1.15rem/1.25 var(--head);min-height:2.6em;margin:6px 0 0;text-align:center}
+.meter span{display:block;font-size:2.4rem;color:var(--accent)}
+.nav{display:flex;gap:10px;margin-top:20px}
+button{font:700 1rem var(--head);border:0;border-radius:12px;padding:14px 18px;cursor:pointer;background:var(--accent);color:var(--accent-ink);flex:1}
+button.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);flex:0 0 auto}
+button.skip{background:none;color:var(--muted);flex:0 0 auto;text-decoration:underline;font-weight:500;font-family:var(--body);padding-inline:6px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.err{color:var(--accent);font-weight:600;min-height:1.3em;margin:10px 0 0;font-size:.92rem}
+#hasil{margin:16px 16px 0}
+#hasil h2{font:800 1.7rem/1.1 var(--head);margin:0 0 4px}
+#hasil pre{white-space:pre-wrap;word-break:break-word;font:400 .95rem/1.6 var(--body);background:var(--card);border:1.5px dashed var(--ok);border-radius:14px;padding:16px;margin:12px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1 1 180px;text-align:center;text-decoration:none}
+a.btn{display:block;font:700 1rem var(--head);border-radius:12px;padding:14px 18px;background:var(--ok);color:var(--card)}
+.foot{text-align:center;color:var(--muted);font-size:.8rem;margin:22px 16px 0}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){#flag{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <p class="stamp">Simaksi No. 3726/MDPL/SEN-2100</p>
+    <h1>Dear bu Aisyah Naik ke 3726 mdpl bareng aku?</h1>
+    <p class="lead">Pendakian versi layar lebar. Tanpa tenda, tanpa carrier, cuma popcorn dan sedikit nyali. Gunung emang tinggi, tapi yang bikin aku deg-degan itu ibu. Isi lembar izin ini dulu sebelum berangkat.</p>
+    <dl class="facts">
+      <div><dt>Hari</dt><dd>Senin</dd></div>
+      <div><dt>Jam</dt><dd>19.15, 20.15, 21.00</dd></div>
+      <div><dt>Basecamp</dt><dd>KCP Mall</dd></div>
+    </dl>
+    <div class="alt" aria-live="polite">
+      <div class="alt-n"><span id="altn">0</span><small>mdpl</small></div>
+      <div class="alt-p" id="altp">Pos 0 dari 9</div>
+    </div>
+    <svg class="ridge" viewBox="0 0 540 96" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 96V60L60 44 110 56 190 24 250 44 330 8 390 34 450 22 500 46 540 36V96Z" fill="currentColor" opacity=".35"/>
+      <path d="M0 96V74L90 56 170 70 260 48 350 68 440 52 540 70V96Z" fill="currentColor"/>
+      <g id="flag"><path d="M0 0V-16" stroke="#f2a516" stroke-width="2"/><path d="M0 -16L12 -12 0 -8Z" fill="#ff5d73"/><circle r="3.2" fill="#f2a516"/></g>
+    </svg>
+  </header>
+
+  <main>
+    <form class="card" id="f" novalidate>
+      <div id="step"></div>
+      <p class="err" id="err" role="alert"></p>
+      <div class="nav">
+        <button type="button" class="ghost" id="back">Kembali</button>
+        <button type="button" class="skip" id="skip" hidden>Lewati</button>
+        <button type="submit" id="next">Lanjut</button>
+      </div>
+    </form>
+
+    <section id="hasil" hidden>
+      <h2>Izin ibu udah terbit</h2>
+      <p class="sub" style="margin:0;color:var(--muted)">Kirim ke orang yang ngajak ibu. Nanti WhatsApp bakal minta ibu pilih kontaknya.</p>
+      <pre id="pesan"></pre>
+      <div class="row">
+        <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Kirim via WhatsApp</a>
+        <button type="button" class="ghost" id="salin">Salin jawaban</button>
+      </div>
+      <p style="text-align:center;margin:14px 0 0"><button type="button" class="skip" id="ulang">Isi ulang dari awal</button></p>
+    </section>
+  </main>
+  <p class="foot">Puncak ada di 3726 mdpl. Kursi bioskop sedikit lebih rendah.</p>
+</div>
+
+<script>
+(function(){
+  var S=[
+    {k:'nama',type:'text',label:'Pendaki',q:'Siapa nama pendaki yang bikin aku semangat naik nihhh?',s:'Nama atau panggilan yang paling ibu suka.',ph:'Nama atau panggilan ibu',req:'Isi nama pendaki dulu.'},
+    {k:'status',type:'radio',label:'Status',q:'Siap naik bareng aku bu, atau masih mikirin aku dulu?',s:'Jawab jujur, basecamp nggak bakal ngejudge.',req:'Pilih status kesiapan dulu.',o:[
+      ['Siap naik! Ketemu di basecamp ya fajar.','Siap naik','Gas, ketemu di basecamp fajar.'],
+      ['Mau sih, tapi ada yang perlu diatur dulu fajar.','Mau, tapi atur dulu','Ada syaratnya, tulis di akhir ya.'],
+      ['Belum bisa kali ini fajar, tapi ajak lagi dong.','Belum bisa kali ini','Tapi jangan kapok ngajak ya.']]},
+    {k:'jam',type:'radio',label:'Jam tayang',q:'Mau berangkat naik di jam berapa nih?',s:'Ada tiga keberangkatan hari Senin, pilih yang paling pas buat ibu.',req:'Pilih jam keberangkatan dulu.',o:[
+      ['19.15','19.15','Paling awal, abis itu masih sempat makan malam.'],
+      ['20.15','20.15','Pas banget, nggak kepagian nggak kemalaman.'],
+      ['21.00','21.00','Paling malam, suasananya paling syahdu.']]},
+    {k:'logistik',type:'multi',label:'Logistik',q:'Bekal apa biar ibu betah di sampingku anjayyy?',s:'Boleh pilih lebih dari satu. Yang manis-manis udah ada aku, sisanya pilih di bawah.',o:['Popcorn asin','Popcorn karamel (manisnya kalah sama ibu)','Popcorn campur (bingung milih)','Minuman dingin','Makan dulu','Camilan manis']},
+    {k:'seram',type:'radio',label:'Peran',q:'Kalau kita mendaki berdua, ibu mau jadi apa untukku?',s:'Pilih yang paling ibu banget.',o:[
+      ['Senter, biar hari-harimu terang','Senter','Nerangin jalan, sekalian hari-harimu.'],
+      ['Peta, biar ibu nggak nyasar','Peta','Aku yang kasih arah, tenang aja.'],
+      ['Termos kopi, biar hatimu tetap anget','Termos kopi','Anget-nya awet sampai puncak.'],
+      ['Tenda, tempat ibu pulang','Tenda','Tempat pulang paling nyaman.']]},
+    {k:'degdegan',type:'range',label:'Deg-degan',q:'Seberapa deg-degan mau nonton bareng aku?',s:'Geser sesuai kondisi jantung ibu. Punyaku udah di angka 10.',lab:['Santai kayak di pantai','Biasa aja sih','Agak penasaran','Mulai senyum-senyum sendiri','Salting dikit','Jantung ikut nanjak','Telapak tangan dingin','Udah latihan senyum di cermin','Lupa cara jalan yang normal','Hampir pingsan di tanjakan','Detak jantungku kedengeran sampe basecamp']},
+    {k:'habis',type:'radio',label:'Reaksi',q:'Kalau aku bilang ibu manis, reaksimu?',s:'Jujur aja, ini bukan ujian.',o:[
+      ['Senyum malu-malu sambil nunduk','Senyum malu-malu',''],
+      ['Bilang ah biasa aja, padahal seneng banget','Bilang ah biasa aja','Dalam hati udah kayang.'],
+      ['Bales gombalan yang lebih parah','Bales gombal lebih parah','Siap adu gombal sampai puncak.'],
+      ['Pura-pura nggak denger, terus salting','Pura-pura nggak denger','Telinga bilang nggak, pipi bilang iya.']]},
+    {k:'panggil',type:'text',label:'Panggilan',q:'Kalau aku dikasih nama panggilan, ibu pilih yang mana?',s:'Boleh yang lucu, boleh yang manis, asal jangan yang jahat.',ph:'Misal: si paling baik hati'},
+    {k:'cat',type:'area',label:'Catatan',q:'Ada pesan terakhir buat aku?',s:'Opsional. Boleh juga isi pengakuan atau gombalan balasan.',ph:'Misal: asal bukan kursi paling depan.'}
+  ];
+  var A={},i=0,f=document.getElementById('f'),box=document.getElementById('step'),err=document.getElementById('err'),
+      nextB=document.getElementById('next'),backB=document.getElementById('back'),skipB=document.getElementById('skip'),
+      altn=document.getElementById('altn'),altp=document.getElementById('altp'),flag=document.getElementById('flag'),
+      cur=0,raf;
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
+  function setAlt(n){
+    var to=Math.round(3726*n/S.length);cancelAnimationFrame(raf);
+    altp.textContent=n>=S.length?'Puncak tercapai':'Pos '+n+' dari '+S.length;
+    var x=30+(n/S.length)*480,y=[70,66,60,56,50,44,36,26,18,10][Math.min(n,9)]||10;
+    flag.style.transform='translate('+x+'px,'+y+'px)';
+    if(reduce){altn.textContent=to.toLocaleString('id-ID');cur=to;return}
+    var from=cur,t0=performance.now();
+    (function tick(t){var p=Math.min(1,(t-t0)/600),e=1-Math.pow(1-p,3);
+      cur=Math.round(from+(to-from)*e);altn.textContent=cur.toLocaleString('id-ID');
+      if(p<1)raf=requestAnimationFrame(tick)})(t0);
+  }
+
+  function render(){
+    var s=S[i],h='<h2 class="q" id="qh">'+s.q+'</h2>'+(s.s?'<p class="sub">'+s.s+'</p>':'<p class="sub"></p>');
+    if(s.type==='text')h+='<input type="text" id="in" autocomplete="off" aria-labelledby="qh" placeholder="'+esc(s.ph)+'">';
+    else if(s.type==='area')h+='<textarea id="in" aria-labelledby="qh" placeholder="'+esc(s.ph)+'"></textarea>';
+    else if(s.type==='radio'){h+='<fieldset class="opts" aria-labelledby="qh">';
+      s.o.forEach(function(o){h+='<label class="opt"><input type="radio" name="r" value="'+esc(o[0])+'"><span><b>'+o[1]+'</b>'+(o[2]?'<small>'+o[2]+'</small>':'')+'</span></label>'});h+='</fieldset>'}
+    else if(s.type==='multi'){h+='<fieldset class="opts chips" aria-labelledby="qh" style="display:flex">';
+      s.o.forEach(function(o){h+='<label class="opt"><input type="checkbox" name="m" value="'+esc(o)+'"> '+o+'</label>'});h+='</fieldset>'}
+    else if(s.type==='range'){h+='<input type="range" id="in" min="0" max="10" step="1" value="5" aria-labelledby="qh"><p class="meter" id="mt" aria-live="polite"></p>'}
+    box.innerHTML=h;err.textContent='';
+    var v=A[s.k],el=document.getElementById('in');
+    if(el&&(s.type==='text'||s.type==='area')&&v)el.value=v;
+    if(s.type==='radio'&&v){var r=[].filter.call(box.querySelectorAll('input'),function(x){return x.value===v})[0];if(r)r.checked=true}
+    if(s.type==='multi'&&v)[].forEach.call(box.querySelectorAll('input'),function(x){x.checked=v.indexOf(x.value)>-1});
+    if(s.type==='range'){var mt=document.getElementById('mt');
+      var show=function(){var n=+el.value;mt.innerHTML='<span>'+n+'/10</span>'+s.lab[n]};
+      if(v!=null)el.value=v.n;show();el.addEventListener('input',function(){A[s.k]={n:+el.value};show()});}
+    backB.hidden=i===0;skipB.hidden=!!s.req||s.type==='text';
+    nextB.textContent=i===S.length-1?'Ajukan izin naik':'Lanjut';
+    setAlt(i);
+    var first=box.querySelector('input,textarea');if(first&&(s.type==='text'||s.type==='area'))first.focus({preventScroll:true});
+  }
+
+  function collect(){
+    var s=S[i];
+    if(s.type==='text'||s.type==='area')A[s.k]=document.getElementById('in').value.trim();
+    else if(s.type==='radio'){var r=box.querySelector('input:checked');A[s.k]=r?r.value:null}
+    else if(s.type==='multi')A[s.k]=[].map.call(box.querySelectorAll('input:checked'),function(x){return x.value});
+  }
+
+  f.addEventListener('submit',function(e){
+    e.preventDefault();collect();var s=S[i],v=A[s.k];
+    if(s.req&&(!v||(v.length===0))){err.textContent=s.req;return}
+    if(i<S.length-1){i++;render();return}
+    finish();
+  });
+  backB.addEventListener('click',function(){collect();if(i>0){i--;render()}});
+  skipB.addEventListener('click',function(){A[S[i].k]=S[i].type==='multi'?[]:null;if(i<S.length-1){i++;render()}else finish()});
+
+  function finish(){
+    setAlt(S.length);
+    var d=A.degdegan,dl=S.filter(function(x){return x.k==='degdegan'})[0].lab,
+        t='Simaksi Nonton 3726 MDPL\nSenin, KCP Mall\n\nPendaki: '+A.nama+'\nStatus: '+A.status;
+    if(A.jam)t+='\nJam berangkat: '+A.jam;
+    if(A.logistik&&A.logistik.length)t+='\nLogistik: '+A.logistik.join(', ');
+    if(A.seram)t+='\nPeranku di pendakian kita: '+A.seram;
+    if(d)t+='\nTingkat deg-degan: '+d.n+'/10 ('+dl[d.n]+')';
+    if(A.habis)t+='\nKalau dibilang manis: '+A.habis;
+    if(A.panggil)t+='\nPanggilan untukmu: '+A.panggil;
+    if(A.cat)t+='\nCatatan: '+A.cat;
+    document.getElementById('pesan').textContent=t;
+    document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(t);
+    window._t=t;f.hidden=true;
+    var o=document.getElementById('hasil');o.hidden=false;o.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+  }
+
+  document.getElementById('ulang').addEventListener('click',function(){A={};i=0;cur=0;document.getElementById('hasil').hidden=true;f.hidden=false;render();window.scrollTo(0,0)});
+  document.getElementById('salin').addEventListener('click',function(){
+    var b=this,t=window._t||'';
+    function ok(){b.textContent='Tersalin';setTimeout(function(){b.textContent='Salin jawaban'},1800)}
+    function fb(){var r=document.createRange();r.selectNodeContents(document.getElementById('pesan'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Teks terpilih, salin manual'}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else fb();
+  });
+  render();
+})();
+</script>
+</body>
+</html>
